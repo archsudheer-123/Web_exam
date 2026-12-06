@@ -1,0 +1,61 @@
+
+
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+    <title>Change Background</title>
+
+    <style>
+
+        button {
+
+            padding: 10px;
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<center>
+
+<h1>Change Background</h1>
+
+<button onclick="change()">Change</button>
+
+</center>
+
+<script>
+
+var colors = ["red", "yellow", "blue", "green"];
+
+let i = 0;
+
+function change()
+
+{
+
+    document.body.style.backgroundColor = colors[i];
+
+    i++;
+
+    if (i == colors.length)
+
+    {
+
+        i = 0;
+
+    }
+
+}
+
+</script>
+
+</body>
+
+</html>
