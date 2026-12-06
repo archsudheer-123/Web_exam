@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript</title>
+</head>
+
+<body bgcolor="lavender">
+
+<h1><center><b><i>STRING AND MATH FUNCTIONS</i></b></center></h1>
+
+<script>
+
+var a = "Good morning";
+var b = "hello";
+var c = "how are you?";
+
+document.write("String 1 = " + a + "<br>");
+document.write("String 2 = " + b + "<br><br>");
+document.write("String 3 = " + c + "<br><br>");
+
+document.write("<h2><i>STRING FUNCTIONS</i></h2>");
+
+document.write("CONCATENATION = " + a + b + a + "<br><br>");
+
+document.write("UPPERCASE = " + a.toUpperCase() + "<br><br>");
+document.write("b.toUpperCase() = " + b.toUpperCase() + "<br><br>");
+document.write("c.toUpperCase() = " + c.toUpperCase() + "<br><br>");
+
+document.write("a.toLowerCase() = " + a.toLowerCase() + "<br><br>");
+document.write("b.toLowerCase() = " + b.toLowerCase() + "<br><br>");
+document.write("c.toLowerCase() = " + c.toLowerCase() + "<br><br>");
+
+document.write("REPLACE = " + a.replace("Good morning", "hi") + "<br><br>");
+
+document.write("<h2><i>MATHS FUNCTIONS</i></h2>");
+
+var x = 25;
+var y = 4;
+
+document.write("Square Root = " + Math.sqrt(x) + "<br><br>");
+document.write("Square Root = " + Math.sqrt(y) + "<br><br>");
+
+document.write("Power = " + Math.pow(x, 2) + "<br><br>");
+document.write("Power = " + Math.pow(y, 2) + "<br><br>");
+
+document.write("Absolute = " + Math.abs(10) + "<br><br>");
+
+</script>
+
+</body>
+</html>
