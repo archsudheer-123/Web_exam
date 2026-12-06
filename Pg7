@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+    <title>Student Registration Form</title>
+
+</head>
+
+<body bgcolor="blue">
+
+<center>
+
+<h2>Student Registration Form</h2>
+
+<form onsubmit="return validateform();">
+
+<label>Name:</label>
+
+<input type="text" name="name" id="name">
+
+<br><br>
+
+<label>Email:</label>
+
+<input type="text" name="email" id="email">
+
+<br><br>
+
+<label>Password:</label>
+
+<input type="password" name="password" id="password">
+
+<br><br>
+
+<label>Age:</label>
+
+<input type="number" name="age" id="age">
+
+<br><br>
+
+<label>Course:</label>
+
+<select name="course" id="course">
+
+    <option value="">Select</option>
+
+    <option>MCA</option>
+
+    <option>MCom</option>
+
+    <option>M.Tech</option>
+
+    <option>BCA</option>
+
+</select>
+
+<br><br>
+
+<label>Gender:</label>
+
+<input type="radio" name="gender" value="Male"> Male
+
+<input type="radio" name="gender" value="Female"> Female
+
+<br><br>
+
+<label>Address:</label>
+
+<input type="text" name="address" id="address">
+
+<br><br>
+
+<label>Hobby:</label>
+
+<input type="checkbox" name="hobby" value="Reading"> Reading
+
+<input type="checkbox" name="hobby" value="Sports"> Sports
+
+<input type="checkbox" name="hobby" value="Music"> Music
+
+<input type="checkbox" name="hobby" value="Others"> Others
+
+<br><br>
+
+<label>Date of Birth:</label>
+
+<input type="date" name="dob" id="dob">
+
+<br><br>
+
+<input type="submit" value="Register">
+
+<input type="reset" value="Clear">
+
+</form>
+
+</center>
+
+<script>
+
+function validateform()
+
+{
+
+    var name = document.getElementById("name").value;
+
+    var email = document.getElementById("email").value;
+
+    var password = document.getElementById("password").value;
+
+    var age = document.getElementById("age").value;
+
+    var dob = document.getElementById("dob").value;
+
+    var course = document.getElementById("course").value;
+
+    var address = document.getElementById("address").value;
+
+    var gender = document.getElementsByName("gender");
+
+    var hobby = document.getElementsByName("hobby");
+
+    var msg = "";
+
+    var selected = false;
+
+    var genderSelected = false;
+
+    if (name == "")
+
+    {
+
+        msg += "Enter your name\n";
+
+    }
+
+    if (email == "")
+
+    {
+
+        msg += "Enter your email\n";
+
+    }
+
+    if (password == "")
+
+    {
+
+        msg += "Enter your password\n";
+
+    }
+
+    if (age == "")
+
+    {
+
+        msg += "Enter your age\n";
+
+    }
+
+    if (dob == "")
+
+    {
+
+        msg += "Enter your date of birth\n";
+
+    }
+
+    if (course == "")
+
+    {
+
+        msg += "Select your course\n";
+
+    }
+
+    for (var i = 0; i < gender.length; i++)
+
+    {
+
+        if (gender[i].checked)
+
+        {
+
+            genderSelected = true;
+
+        }
+
+    }
+
+    if (genderSelected == false)
+
+    {
+
+        msg += "Select your gender\n";
+
+    }
+
+    if (address == "")
+
+    {
+
+        msg += "Enter your address\n";
+
+    }
+
+    for (var i = 0; i < hobby.length; i++)
+
+    {
+
+        if (hobby[i].checked)
+
+        {
+
+            selected = true;
+
+        }
+
+    }
+
+    if (selected == false)
+
+    {
+
+        msg += "Select at least one hobby\n";
+
+    }
+
+    if (msg != "")
+
+    {
+
+        alert(msg);
+
+        return false;
+
+    }
+
+    else
+
+    {
+
+        alert("Successfully registered");
+
+        return true;
+
+    }
+
+}
+
+</script>
+
+</body>
+
+</html>
