@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Mouse Over Event</title>
+</head>
+<body>
+<h2>Move the mouse over the image</h2>
+<div onmouseover="newContent()" onmouseout="changeContent()">
+<img id="myImage" src="D:\archanaweb\flower.jpeg" width="200" height="150">
+<h3 id="myText">This is the Original Image</h3>
+</div>
+<script>
+
+function newContent()
+{
+	document.getElementById("myImage").src="D:/archanaweb/flower2.jpeg";
+	document.getElementById("myText").innerHTML="This is the New Image";
+}
+
+function changeContent()
+{
+	document.getElementById("myImage").src="D:/archanaweb/flower3.jpeg";
+	document.getElementById("myText").innerHTML="This is the Original Image";
+}
+</script>
+</body>
+</html>
